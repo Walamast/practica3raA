@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Mundial de la Mitocondria</title>
+    <style>
+        :root {
+            --primary: #10b981;
+            --primary-dark: #059669;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --accent: #3b82f6;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+        }
+        header {
+            background: rgba(15, 23, 42, 0.9);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid var(--primary);
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-decoration: none;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        .nav-links a {
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        .hero {
+            height: 100vh;
+            background: linear-gradient(180deg, rgba(15,23,42,0.6) 0%, rgba(15,23,42,0.95) 100%), 
+                        url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 1rem;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 4px 6px rgba(0,0,0,0.5);
+            color: #ffffff;
+        }
+        .hero h1 span {
+            color: var(--primary);
+        }
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 800px;
+            margin-bottom: 2rem;
+            color: #cbd5e1;
+        }
+        .btn {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.75rem 2rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+        }
+        .btn:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--primary);
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent);
+            margin: 0.5rem auto 0;
+            border-radius: 2px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background-color: #1e293b;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s;
+            border: 1px solid #334155;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card-img {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 1.5rem;
+        }
+        .card-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+        }
+        .analogy-box {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            background-color: #1e293b;
+            padding: 2.5rem;
+            border-radius: 16px;
+            border-left: 8px solid var(--primary);
+        }
+        .analogy-header {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--light);
+        }
+        footer {
+            background-color: #020617;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+            border-top: 1px solid #1e293b;
+            color: #64748b;
+        }
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="logo">Mundial & Mitocondria</a>
+            <ul class="nav-links">
+                <li><a href="#intro">Analogía</a></li>
+                <li><a href="#alineacion">La Alineación</a></li>
+                <li><a href="#atp">El Trofeo (ATP)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>El Mundial de la <span>Mitocondria</span></h1>
+            <p>¿Qué tienen en común la máxima cita del fútbol y la central energética de nuestras células? Para ganar la copa del mundo, cada célula debe jugar su propio partido metabólico a nivel molecular.</p>
+            <a href="#intro" class="btn">Comenzar el Partido</a>
+        </section>
+
+        <section id="intro">
+            <h2 class="section-title">El Gran Encuentro: Metabolismo vs. Fútbol</h2>
+            <div class="analogy-box">
+                <p class="analogy-header">🏆 90 minutos de juego requieren millones de ATP</p>
+                <p>En el Mundial de Fútbol, un jugador recorre en promedio 10 kilómetros por partido. Para mantener este rendimiento, sus músculos demandan energía inmediata. Aquí es donde entra nuestro "director técnico molecular": la <strong>mitocondria</strong>. Mediante la respiración celular, transforma los nutrientes de los alimentos (glucosa) y el oxígeno en ATP, la moneda energética que permite cada sprint, pase y gol.</p>
+            </div>
+        </section>
+
+        <section id="alineacion">
+            <h2 class="section-title">La Alineación Táctica de la Mitocondria</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=600&q=80" alt="Membrana celular" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">Membrana Externa (La Defensa)</h3>
+                        <p>Funciona como la línea defensiva. Es permeable y permite el paso de moléculas pequeñas y selectas, resguardando el orden táctico del interior celular.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1504151932400-72d425550d2c?auto=format&fit=crop&w=600&q=80" alt="Espacio intermembrana" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">Espacio Intermembrana (El Mediocampo)</h3>
+                        <p>Donde se acumulan los protones (H+). Es el área de transición rápida y distribución, preparando la gran jugada de ataque hacia la síntesis de energía.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1518152006812-edab29b069ac?auto=format&fit=crop&w=600&q=80" alt="Matriz mitocondrial" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">La Matriz (El Área de Gol)</h3>
+                        <p>Aquí ocurre el Ciclo de Krebs. Es la zona de definición donde se oxidan los sustratos para generar los "pases clave" (NADH y FADH2) listos para anotar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="atp">
+            <h2 class="section-title">El Trofeo: El ATP</h2>
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">El trifosfato de adenosina (ATP) es la ansiada Copa del Mundo. Cada segundo de respiración celular tiene como único objetivo fabricar esta molécula para que los atletas puedan levantar los brazos y gritar ¡CAMPEONES!</p>
+                <img src="https://images.unsplash.com/photo-1518063319789-7217e6706b04?auto=format&fit=crop&w=800&q=80" alt="Copa del Mundo" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.5);">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Copa del Mundo Molecular. Diseñado con pasión por la ciencia y el deporte.</p>
+    </footer>
+</body>
+</html>
